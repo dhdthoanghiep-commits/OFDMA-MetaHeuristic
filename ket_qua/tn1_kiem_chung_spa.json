@@ -1,0 +1,35 @@
+{
+ "goldsmith_4_7": {
+  "C_Mbps": 10.933133593777152,
+  "gamma0": 2.6405867970660166,
+  "C_chia_deu_Mbps": 10.910975781787753,
+  "p_mW": [
+   2.7870370370370345,
+   3.5370370370370345,
+   3.6759259259259234
+  ]
+ },
+ "goldsmith_4_4": {
+  "C_kbps": 200.66469775769306,
+  "gamma0": 0.8935660989005734,
+  "C_cong_thuc_kbps": 200.66469775769303,
+  "cong_suat_kenh_xau": 0.0
+ },
+ "ngau_nhien": {
+  "so_phep_gan": 6000,
+  "sai_so_tong_cong_suat": 3.607459036610772e-12,
+  "p_nho_nhat": 0.0,
+  "sai_lech_ty_le_lon_nhat": 1.2345902078436666e-11,
+  "sai_lech_so_voi_doi_chung": 9.816229919728229e-14,
+  "sai_lech_chia_doi_thuan": 4.700900169578644e-13,
+  "so_lan_giai_lai_shen_tb": 3.1416666666666666,
+  "so_lan_giai_lai_shen_max": 5,
+  "ty_le_ca_can_giai_lai": 1.0,
+  "so_kenh_bi_tat_tb_moi_phep_gan": 13.344333333333333
+ },
+ "so_voi_slsqp": {
+  "so_ca": 20,
+  "chenh_tuong_doi_nho_nhat": -9.139479053086998e-16,
+  "chenh_tuong_doi_tb": 1.6295167604061786e-13
+ }
+}

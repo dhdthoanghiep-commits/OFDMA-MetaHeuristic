@@ -1,0 +1,26 @@
+{
+ "RS": {},
+ "GA": {
+  "kich_thuoc": 50,
+  "giai_dau": 3
+ },
+ "SA": {
+  "L": 100,
+  "ty_le_cuoi": 0.0001
+ },
+ "PSO": {
+  "so_hat": 40,
+  "vmax": 0.2
+ },
+ "MMAS": {
+  "so_kien": 10,
+  "rho": 0.02,
+  "beta": 1.0
+ },
+ "LSHADE": {
+  "N_init": 100
+ },
+ "GWO": {
+  "so_soi": 10
+ }
+}
